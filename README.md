@@ -16,6 +16,18 @@ python students.py cse.json     # another list
 
 `StudentDatabase` holds the rules, and `run` holds the menu, so the tests can check the rules without a keyboard: `pip install pytest`, then `pytest`.
 
+## How it fits together
+
+```mermaid
+flowchart TD
+    U[Keyboard] --> R[run: menu]
+    R --> S[StudentDatabase: rules]
+    S --> N[New file, complete]
+    N -->|replaces| J[(students.json)]
+    S --> C[CSV for Excel]
+    J -->|damaged| X[Reported, never overwritten]
+```
+
 ## Licence
 
 [MIT](LICENSE).
