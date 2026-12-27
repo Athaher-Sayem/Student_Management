@@ -15,3 +15,7 @@ python students.py cse.json     # another list
 - The CSV export opens in Excel, with Bangla names too.
 
 `StudentDatabase` holds the rules, and `run` holds the menu, so the tests can check the rules without a keyboard: `pip install pytest`, then `pytest`.
+
+## Licence
+
+[MIT](LICENSE).
